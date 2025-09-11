@@ -1,0 +1,232 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    margin: 20px;
+    padding: 5px;
+    background: #292c70;
+    color: white;
+}
+
+h1 {
+    margin-top: 0;
+    font-size: 22px;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 20px;
+}
+
+h3 {
+    margin-top: 0;
+    font-size: 18px;
+}
+
+h4 {
+    margin-top: 0;
+    font-size: 16px;
+}
+
+h5 {
+    margin-top: 0;
+    font-size: 14px;
+}
+
+h6 {
+    margin-top: 0;
+    font-size: 12px;
+}
+
+code {
+    font-size: 1.2em;
+}
+
+button {
+    padding: 8px;
+    border-radius: 0.25rem;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.disabled {
+    opacity: 0.6;
+    cursor: default;
+}
+
+.main-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 50px);
+}
+
+.title {
+    margin-bottom: 20px;
+    font-size: 32px;
+    text-align: center;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main-button-container {
+    display: flex;
+    gap: 20px;
+}
+
+.game {
+    display: flex;
+    justify-content: space-around;
+}
+
+.back-button {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.btn-primary {
+    background: #0070df;
+}
+
+.btn-primary:hover {
+    background: #1e83e6;
+}
+
+.btn-secondary {
+    background: #df8600;
+}
+
+.btn-secondary:hover {
+    background: #efa029;
+}
+
+.btn-warning {
+    background: #cc3e00;
+}
+
+.btn-warning:hover {
+    background: #e65c20;
+}
+
+.btn-success {
+    background: #068e0f;
+}
+
+.btn-success:hover {
+    background: #1fb629;
+}
+
+.btn-error {
+    background: #b80000;
+}
+
+.btn-error:hover {
+    background: #d31f1f;
+}
+
+.board {
+    display: flex;
+    flex-direction: column;
+    border: solid 2px #000c5f;
+}
+
+.board-row {
+    display: flex;
+}
+
+.square {
+    border: solid 1px #000c5f;
+    height: 30px;
+    width: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.square:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.fleet-list {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 10px 0 5px;
+}
+
+.ship-orientation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0 5px;
+}
+
+.winner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 0 20px;
+}
+
+.board-header {
+    margin-bottom: 10px;
+}
+
+.button-menu {
+    padding: 10px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.hits-footer {
+    display: flex;
+    justify-content: end;
+    margin-top: 10px;
+    font-size: 12px;
+}
+
+.sunk-ships-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.toast {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    opacity: 0.95;
+    z-index: 1000;
+    animation: fadein 0.3s ease-in-out;
+}
+
+.toast.info {
+    background: #0070df;
+}
+
+.toast.success {
+    background: #068e0f;
+}
+
+.toast.error {
+    background: #b80000;
+}
+
+.toast.warning {
+    background: #cc3e00;
+}
+
+@keyframes fadein {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
